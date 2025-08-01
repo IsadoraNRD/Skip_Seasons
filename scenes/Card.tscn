@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://bytlg6sxis748"]
+
+[ext_resource type="Texture2D" uid="uid://deh6f3h747n6a" path="res://Assets/Top-Down/Cards/Clubs-88x124.png" id="1_yiag5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uu6xs"]
+size = Vector2(88, 124)
+
+[node name="Card" type="Node2D"]
+
+[node name="cardImage" type="Sprite2D" parent="."]
+texture = ExtResource("1_yiag5")
+region_enabled = true
+region_rect = Rect2(0, 0, 88, 124)
+
+[node name="Area2D" type="Area2D" parent="cardImage"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cardImage/Area2D"]
+shape = SubResource("RectangleShape2D_uu6xs")

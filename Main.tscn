@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://cofyqknrf1a81"]
+
+[ext_resource type="Script" uid="uid://dd4ih2jqf2b5n" path="res://scripts/CardManager.gd" id="2_r0du0"]
+[ext_resource type="PackedScene" uid="uid://bytlg6sxis748" path="res://scenes/Card.tscn" id="2_uu6xs"]
+
+[node name="Main" type="Node2D"]
+
+[node name="CardManager" type="Node2D" parent="."]
+script = ExtResource("2_r0du0")
+
+[node name="Card" parent="CardManager" instance=ExtResource("2_uu6xs")]
+position = Vector2(108, 93)
+
+[node name="Card2" parent="CardManager" instance=ExtResource("2_uu6xs")]
+position = Vector2(419, 193)
